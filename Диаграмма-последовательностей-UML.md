@@ -1,1 +1,1 @@
-![](path)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/Untitled%20Document%20(1).png)
