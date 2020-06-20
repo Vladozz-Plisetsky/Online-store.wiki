@@ -1,1 +1,1 @@
-https://github.com/Vladozz-Plisetsky/Online-store/blob/master/bpmn.jpg
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/bpmn.jpg)
