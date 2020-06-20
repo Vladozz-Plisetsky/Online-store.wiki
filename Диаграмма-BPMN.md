@@ -1,1 +1,1 @@
-пусто
+https://github.com/Vladozz-Plisetsky/Online-store/blob/master/bpmn.jpg
