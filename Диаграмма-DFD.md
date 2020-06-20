@@ -1,1 +1,1 @@
-ничего
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/dfd.jpg)
