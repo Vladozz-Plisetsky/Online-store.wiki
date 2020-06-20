@@ -1,1 +1,6 @@
-м
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/IDEF01.jpg)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/IDEF02.jpg)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/IDEF03.jpg)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/IDEF04.jpg)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/IDEF05.jpg)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/IDEF06.jpg)
