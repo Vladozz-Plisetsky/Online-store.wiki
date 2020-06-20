@@ -1,1 +1,1 @@
-![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/epc.png)
+![](https://github.com/Vladozz-Plisetsky/Online-store/blob/master/диаграммы/epc.jpg)
